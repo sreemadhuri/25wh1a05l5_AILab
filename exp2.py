@@ -22,7 +22,7 @@ if path:
     print("Shortest path:")
     for position in path:
         print(position)
-    print("Total cost:",len(path)-1)
+    print("Total rewards:",len(path)-1)
 else:
     print("No path found")
 
